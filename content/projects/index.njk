@@ -1,0 +1,79 @@
+---
+title: Projects
+---
+<div id="projects">
+
+  <div class="columns">
+    
+      <div class="column">
+        <h2># now</h2>
+        <div class="column-content column-overflow-y">
+          
+          {% for project in collections.now %}
+          {% if loop.index0 < collections.now.length %}
+          <div class="card">
+
+              <p class="title">{{ project.data.title}} </p>
+              <p class="subtitle">{{ project.data.description }}</p>
+
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    
+      <div class="column">
+        <h2># next</h2>
+        <div class="column-content column-overflow-y">
+          
+          {% for project in collections.next %}
+          {% if loop.index0 < collections.next.length %}
+          <div class="card">
+
+              <p class="title">{{ project.data.title}} </p>
+              <p class="subtitle">{{ project.data.description }}</p>
+
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    
+      <div class="column">
+        <h2># paused</h2>
+        <div class="column-content column-overflow-y">
+          
+          {% for project in collections.paused %}
+          {% if loop.index0 < collections.paused.length %}
+          <div class="card">
+
+              <p class="title">{{ project.data.title}} </p>
+              <p class="subtitle">{{ project.data.description }}</p>
+
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    
+      <div class="column">
+        <h2># someday</h2>
+        <div class="column-content column-overflow-y">
+          
+          {% for project in collections.someday %}
+          {% if loop.index0 < collections.someday.length %}
+          <div class="card">
+
+              <p class="title">{{ project.data.title}} </p>
+              <p class="subtitle">{{ project.data.description }}</p>
+
+          </div>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+      
+
+
+  </div>
+</div>

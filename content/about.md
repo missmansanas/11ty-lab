@@ -1,6 +1,5 @@
 ---
-title: About
-layout: layouts/page.njk
+title: about
 ---
 
 I go by many names depending on the context: Apple, Paola, Ming, Jan.

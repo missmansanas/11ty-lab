@@ -666,6 +666,74 @@ backdrop-filter: blur(5px);
 border: 1px solid rgba(21, 21, 21, 0.3);
 }
 }
+.my-nav{
+  /* color: red; */
+  position: absolute;
+  top: 8px;
+  right: 30px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+
+  & > a {
+    text-decoration: none;
+    font-style: italic;
+    font-size: large;
+  }
+
+  & > a:hover {
+    text-decoration: underline;
+    font-size: large;
+  }
+}
+
+#projects .columns {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  overflow-x: auto;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+#projects .column {
+  width: 300px;
+  height: 70vh;
+  padding: 0;
+  display: block;
+
+  & >.column-content.column-overflow-y {
+    /* border: 1px solid darkblue; */
+    overflow-y: auto;
+  }
+
+}
+
+#projects h2 {
+  margin: 0;
+}
+
+#projects .card {
+  width: auto;
+  margin: 16px 0px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  box-shadow: 0px 1px 8px 1px rgba(255,255,255,0.1);
+  -webkit-box-shadow: 0px 1px 8px 1px rgba(255,255,255,0.1);
+  -moz-box-shadow: 0px 1px 8px 1px rgba(255,255,255,0.1);
+
+  & p {
+    margin: 0;
+    padding: 0;
+
+    &.title { font-size: 18px; line-height: 1.5rem; margin-bottom: 4px;}
+    &.subtitle { font-size: 14px; line-height: 1.25rem; color: #ccc; font-style: normal; hyphens: auto; text-align: justify; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+
+  }
+}
 </style>
 
 
@@ -673,7 +741,14 @@ border: 1px solid rgba(21, 21, 21, 0.3);
   <body>
     <a href="#maincontent" class="skip-link">Skip to main content</a>
     <main class="fullwidth" id="maincontent">
-      
+      <navbar class="pt-5">
+
+    <div class="my-nav">
+      <a href="/">home</a><a href="/about">about</a><a href="/sitemap">sitemap</a><a href="/links">links</a>
+    </div>
+
+</navbar>
+
 <header class="pt-3">
   <h1>
     <a class="no-deco text-pinky" href="/">home</a>
@@ -692,16 +767,17 @@ border: 1px solid rgba(21, 21, 21, 0.3);
 </ul>
 <h3>to-do list (maybe eventually a changelog)</h3>
 <h4>14-Dec-2025</h4>
-<ul>
-<li>[x] start - 11ty, nunjucks, markdown</li>
-<li>[x] index page (this)</li>
-<li>[x] <a href="/about">about</a>.</li>
-<li>[ ] <a href="/projects">projects</a>.</li>
-<li>[ ] <a href="/links">links</a>.</li>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked="" type="checkbox" id="task-item-4259375"><label class="task-list-item-label" for="task-item-4259375"> start - 11ty, nunjucks, markdown</label></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked="" type="checkbox" id="task-item-7014276"><label class="task-list-item-label" for="task-item-7014276"> index page (this)</label></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked="" type="checkbox" id="task-item-3021876"> <a href="/about">about</a><label class="task-list-item-label" for="task-item-3021876"> [about](/about).</label></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked="" type="checkbox" id="task-item-5263330"> <a href="/projects">projects</a><label class="task-list-item-label" for="task-item-5263330"> [projects](/projects).</label></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" type="checkbox" id="task-item-8236157"> <a href="/links">links</a><label class="task-list-item-label" for="task-item-8236157"> [links](/links).</label></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" type="checkbox" id="task-item-614606"> <a href="/sitemap">sitemap</a><label class="task-list-item-label" for="task-item-614606"> [sitemap](/sitemap).</label></li>
 </ul>
 <h4>to fix</h4>
-<ul>
-<li>[ ] the weird formatting bug of internal links in task lists specifically</li>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" type="checkbox" id="task-item-977023"><label class="task-list-item-label" for="task-item-977023"> the weird formatting bug of internal links in task lists specifically</label></li>
 </ul>
 
   </section>

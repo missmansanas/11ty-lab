@@ -4,4 +4,22 @@ export default {
   url: "http://localhost:8080",
   language: "en",
   locale: "en_US",
+  navbar: [
+    {
+      nav: "home",
+      url: "/"
+    },
+    {
+      nav: "about",
+      url: "/about"
+    },
+    {
+      nav: "sitemap",
+      url: "/sitemap"
+    },
+    {
+      nav: "links",
+      url: "/links"
+    },
+  ]
 }

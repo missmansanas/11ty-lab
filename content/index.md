@@ -15,8 +15,9 @@ title: home
 - [x] start - 11ty, nunjucks, markdown
 - [x] index page (this)
 - [x] [about](/about).
-- [ ] [projects](/projects).
+- [x] [projects](/projects).
 - [ ] [links](/links).
+- [ ] [sitemap](/sitemap).
 
 
 #### to fix
