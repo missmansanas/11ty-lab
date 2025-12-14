@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ metadata.language }}">
+  <head>
+    {% include "components/seo.njk" %}
+  </head>
+  <body>
+    <a href="#maincontent" class="skip-link">Skip to main content</a>
+    <main class="fullwidth" id="maincontent">
+      {{content | safe}}
+    </main>
+    {# {% include "partials/footer.njk" %} #}
+  </body>
+</html>

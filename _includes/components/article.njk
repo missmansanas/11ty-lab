@@ -1,0 +1,7 @@
+<heading-anchors>
+  <section>
+    {% if show_toc %}
+    <div class="taptoc">{{ content | toc| safe }}</div>
+    {% endif %}{{ content | safe }}
+  </section>
+</heading-anchors>
