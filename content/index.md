@@ -16,8 +16,8 @@ title: home
 - [x] index page (this)
 - [x] [about](/about).
 - [x] [projects](/projects).
-- [ ] [links](/links).
-- [ ] [sitemap](/sitemap).
+- [x] [links](/links).
+- [x] [sitemap](/sitemap).
 
 
 #### to fix

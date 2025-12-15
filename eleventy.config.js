@@ -1,13 +1,17 @@
+import { HtmlBasePlugin } from '@11ty/eleventy';
 import markdownIt from "markdown-it";
 import markdownItTaskLists from 'markdown-it-task-lists';
+// import markdownItReplaceLink from 'markdown-it-replace-link';
 
 export default async function(eleventyConfig) {
+
+	eleventyConfig.addPlugin(HtmlBasePlugin);
 
 	eleventyConfig.addPassthroughCopy({
     "./public": "/"
   });
 
-  eleventyConfig.addBundle("css", { toFileDirectory: "dist", })
+  eleventyConfig.addBundle("css", { toFileDirectory: "public/css", })
 	
   eleventyConfig.setQuietMode(true);
 
@@ -23,7 +27,13 @@ export default async function(eleventyConfig) {
 			enabled: true,
 			label: true,
 			labelAfter: true
-		}
+		},
+		// markdownItReplaceLink, {
+		// 	processHTML: true,
+		// 	replaceLink: function (link, env, token, htmlToken) {
+    //     return "localhost:8080/" + link;
+		// 	}
+		// }
 	)));
 };
 

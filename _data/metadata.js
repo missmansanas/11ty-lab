@@ -14,12 +14,16 @@ export default {
       url: "/about"
     },
     {
+      nav: "links",
+      url: "/links"
+    },
+    {
       nav: "sitemap",
       url: "/sitemap"
     },
     {
-      nav: "links",
-      url: "/links"
+      nav: "main site →",
+      url: "http://missmansanas.com"
     },
   ]
 }
